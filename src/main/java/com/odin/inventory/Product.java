@@ -9,8 +9,25 @@ public class Product {
  @Column(nullable=false,precision=12,scale=2) private BigDecimal price;
  @Column(nullable=false) private int quantity;
  protected Product() {}
- public Product(String sku,String name,BigDecimal price,int quantity){this.sku=sku;this.name=name;this.price=price;this.quantity=quantity;}
- public Long getId(){return id;} public String getSku(){return sku;} public String getName(){return name;}
- public BigDecimal getPrice(){return price;} public int getQuantity(){return quantity;}
- public void setQuantity(int quantity){this.quantity=quantity;}
+ public Product(String sku,String name,BigDecimal price,int quantity){
+  this.sku=sku;this.name=name;this.price=price;this.quantity=quantity;
+ }
+ public Long getId(){
+  return id;
+ }
+ public String getSku(){
+  return sku;
+ }
+ public String getName(){
+  return name;
+ }
+ public BigDecimal getPrice(){
+  return price;
+ }
+ public int getQuantity(){
+  return quantity;
+ }
+ public void setQuantity(int quantity){
+  this.quantity=quantity;
+ }
 }
