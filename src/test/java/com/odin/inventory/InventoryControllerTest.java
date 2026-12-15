@@ -11,6 +11,12 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 class InventoryControllerTest {
  @Autowired MockMvc mvc;
  @MockitoBean InventoryService service;
- @Test void rejectsInvalidAmount() throws Exception {mvc.perform(post("/api/products/KB-100/reserve").contentType("application/json").content("{\"amount\":0}")).andExpect(status().isBadRequest());verifyNoInteractions(service);}
- @Test void listsProducts() throws Exception {when(service.list()).thenReturn(java.util.List.of());mvc.perform(get("/api/products")).andExpect(status().isOk()).andExpect(content().json("[]"));}
+ @Test void rejectsInvalidAmount() throws Exception {
+  mvc.perform(post("/api/products/KB-100/reserve").contentType("application/json").content("{\"amount\":0}")).andExpect(status().isBadRequest());
+  verifyNoInteractions(service);
+ }
+ @Test void listsProducts() throws Exception {
+  when(service.list()).thenReturn(java.util.List.of());
+  mvc.perform(get("/api/products")).andExpect(status().isOk()).andExpect(content().json("[]"));
+ }
 }

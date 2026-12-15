@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/inventory}
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/inventory}
     username: ${DB_USER:inventory}
     password: ${DB_PASSWORD:inventory_dev}
   jpa:

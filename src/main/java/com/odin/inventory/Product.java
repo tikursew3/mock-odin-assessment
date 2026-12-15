@@ -7,7 +7,7 @@ public class Product {
  @Column(nullable=false,unique=true) private String sku;
  @Column(nullable=false) private String name;
  @Column(nullable=false,precision=12,scale=2) private BigDecimal price;
- @Column(nullable=false) private int quantity;
+ @Column(name = "stock_count", nullable=false) private int quantity;
  protected Product() {}
  public Product(String sku,String name,BigDecimal price,int quantity){
   this.sku=sku;this.name=name;this.price=price;this.quantity=quantity;
