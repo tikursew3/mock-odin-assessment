@@ -16,3 +16,6 @@ jobs:
           name: inventory-jar
           path: build/libs/*.jar
           if-no-files-found: error
+
+      - name: Build Docker image
+        run: docker build -t inventory-service:1.0.0 .
